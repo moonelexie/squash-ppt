@@ -1,0 +1,32 @@
+{
+  "title": "壁球入门教程",
+  "style": "mckinsey",
+  "total_slides": 5,
+  "slides": [
+    {
+      "slide_number": 1,
+      "page_type": "cover",
+      "content": "壁球入门教程\nSquash Beginner's Guide\n\n快速掌握这项优雅的室内运动"
+    },
+    {
+      "slide_number": 2,
+      "page_type": "content",
+      "content": "什么是壁球？\n\n• 起源于19世纪英国的室内球拍运动\n• 在四面封闭的球场内进行\n• 被评为最健康的运动之一\n• 30分钟消耗约500卡路里\n\n核心优势：全身锻炼 | 战术思维 | 社交属性"
+    },
+    {
+      "slide_number": 3,
+      "page_type": "content", 
+      "content": "基础装备清单\n\n必备装备：\n1. 壁球拍 - 建议入门选择轻量款(130-150g)\n2. 壁球 - 双黄点球适合初学者\n3. 护目镜 - 安全第一\n4. 室内运动鞋 - 非标记底\n\n可选装备：手套、护腕、运动服"
+    },
+    {
+      "slide_number": 4,
+      "page_type": "content",
+      "content": "核心技术要点\n\n握拍方式\n• 握手式握拍，虎口对准拍框\n\n基本站姿\n• T区站位，双腿微曲\n\n击球动作\n• 正手直线：侧身引拍，手腕固定\n• 反手直线：肘部引导，身体旋转\n\n关键原则：提前准备 → 看球击球 → 快速回位"
+    },
+    {
+      "slide_number": 5,
+      "page_type": "content",
+      "content": "新手训练计划\n\n第1-2周：熟悉球感\n• 对墙练习，正反手各100次/天\n\n第3-4周：移动训练\n• 幽灵步伐，四角移动练习\n\n第5-8周：实战演练\n• 开始约球对打，每周2-3次\n\n建议：找一位教练进行3-5节私教课，快速建立正确动作"
+    }
+  ]
+}
